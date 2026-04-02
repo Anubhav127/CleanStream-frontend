@@ -1,4 +1,4 @@
-export const API_BASE_URL = '/api/v1';
+export const API_BASE_URL = 'https://cleanstream-backend.onrender.com/api/v1';
 
 export const POST_STATUS = {
   PENDING: 'PENDING',
